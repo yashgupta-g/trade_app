@@ -10,7 +10,7 @@ async function getKlines(marketId: number) {
         authMethods: {}
     });
 
-    const klines = await klinesApi.candlesticks(SOL_MARKET_ID, '5m', Date.now() - 1000 * 60 * 60 * 1, Date.now(), 50, false);
+    const klines = await klinesApi.candlesticks(SOL_MARKET_ID, '5m', Date.now() - 1000 * 60 * 60 *  1, Date.now(), 50, false);
     console.log(klines);
 }
 
